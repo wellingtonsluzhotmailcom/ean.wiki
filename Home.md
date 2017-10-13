@@ -4,12 +4,15 @@
 <p>
 <span style='margin-left:10px'>E</span>stá biblioteca tem por finalidade gerar, validar o código E calcular digito verificador o código numérico EAN11, EAN12 e EAN13.
 </p>
+<a href="https://github.com/wellingtonsluzhotmailcom/ean/raw/master/Ean/dist/Ean.jar">download .jar</a>
 
 <h2>Exemplos de utilização</h2>
 <hr/>
 <pre>
 public static void main(String args[]) {
+
         try {
+
             // Gerar código ean13
             System.out.println(Ean.ean13());
             // Gerar código ean12
@@ -20,7 +23,7 @@ public static void main(String args[]) {
             // calcula o digito verificador do código ean11
             System.out.println(Ean.calculaDigEan11("78936521589"));
             
-              // calcula o digito verificador do código ean12
+            // calcula o digito verificador do código ean12
             System.out.println(Ean.calculaDigEan12("205768415862"));
             
             // calcula o digito verificador do código ean13
@@ -32,5 +35,6 @@ public static void main(String args[]) {
         } catch (Exception ex) {
             ex.printStackTrace();
         }
+
     }
 </pre>
